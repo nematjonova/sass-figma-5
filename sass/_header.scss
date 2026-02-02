@@ -1,0 +1,118 @@
+header{
+    margin-top: 40px;
+margin-left: 113px;
+  display: flex;
+    flex-direction: column;
+    gap: 40px;
+
+.header{
+        .ex{
+        z-index: -1;
+        position: absolute;
+    }
+    display: flex;
+    flex-direction: column;
+    gap: 146px;
+    padding:61px ;
+    width: 1292px;
+height: 513px;
+opacity: 1;
+border-radius: 16px;
+background: linear-gradient(220.74deg, #64D3C2 0%, #F0F4DA 111.43%);
+
+.headtext{
+text-align: center;
+justify-content: center;
+    display: flex;
+    gap: 90px;
+.bb{
+    display: flex;
+    gap: 5px;
+    align-items: center;
+}
+}
+
+.headtext2{
+text-align: center;
+justify-content: space-between;
+    display: flex;
+    gap: 90px;
+margin-top: -240px;
+}
+}
+.cards{
+    display: flex;
+    gap: 40px;
+    .ff{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    p{
+        color: #525B5A;
+    }
+    .card{
+        padding: 44px 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 408px;
+height: 312px;
+padding-top: 31px;
+padding-right: 48px;
+padding-bottom: 31px;
+padding-left: 48px;
+gap: 10px;
+opacity: 1;
+border-radius: 12px;
+background-color: #FDDBDB;
+    .ff{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    }
+        .card1{
+        padding: 44px 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 25px;
+        width: 408px;
+height: 312px;
+padding-top: 31px;
+padding-right: 48px;
+padding-bottom: 31px;
+padding-left: 48px;
+gap: 10px;
+opacity: 1;
+border-radius: 12px;
+background-color: #CFF1EC;
+    .ff{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    }
+           .card2{
+        padding: 44px 48px;
+        display: flex;
+        flex-direction: column;
+        gap: 45px;
+        width: 408px;
+height: 312px;
+padding-top: 31px;
+padding-right: 48px;
+padding-bottom: 31px;
+padding-left: 48px;
+gap: 10px;
+opacity: 1;
+border-radius: 12px;
+background-color: #FFF6CA;
+    .ff{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    } 
+}
+}

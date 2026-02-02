@@ -1,0 +1,268 @@
+.first img{
+    width: 1500px;
+}
+.second{
+    display: flex;
+    flex-direction: column;
+    gap: 40px;
+    padding: 50px 116px;
+    .green{
+        display: flex;
+        gap: 40px;
+        .greentext{
+        padding: 47px 35px;
+        display: flex;
+        flex-direction: column;
+background: linear-gradient(180deg, #6AD4C3 42.63%, #DCEFD6 155.06%);
+width: 1273px;
+height: 358px;
+gap: 30px;
+opacity: 1;
+border-radius: 16px;
+h2{
+    font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 32px;
+line-height: 140%;
+letter-spacing: 0%;
+color: white;
+}
+p{
+    font-family: Inter;
+font-weight: 400px;
+font-style: Regular;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0%;
+color: white;
+}
+        }
+    }
+    .blue{
+        display: flex;
+        align-items: center;
+        gap: 50px;
+        .bluetext{
+            width: 456px;
+            padding: 52px 30px;
+height: 346px;
+opacity: 1;
+border-radius: 16px;
+background-color: #007ECD;
+display: flex;
+flex-direction: column;
+gap: 20px;
+        }
+        h2{
+    font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 32px;
+line-height: 140%;
+letter-spacing: 0%;
+color: white;
+}
+p{
+    font-family: Inter;
+font-weight: 400px;
+font-style: Regular;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0%;
+color: white;
+}
+    }
+}
+.third{
+    display: flex;
+    flex-direction: column;
+    gap: 56px;
+    padding: 50px 116px;
+    .buttons{
+        justify-content: space-between;
+        display: flex;
+    }
+    .thridcard{
+        display: flex;
+        justify-content: space-between;
+        .thridmini{
+            padding: 30px 23px;
+            background-color: #F0FBF9;
+            width: 376px;
+height: 326px;
+opacity: 1;
+border-radius: 12px;
+display: flex;
+flex-direction: column;
+gap: 23px;
+h4{
+    color:#0D1525;
+    font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 24px;
+line-height: 34px;
+letter-spacing: 0%;
+}
+p{
+    color:
+    #525B5A;
+    font-family: Inter;
+font-weight: 500px;
+font-style: Medium;
+font-size: 18px;
+line-height: 140%;
+letter-spacing: 0%;
+
+}
+span{
+    color:#181B39;
+    font-family: Inter;
+font-weight: 500px;
+font-style: Medium;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 0%;
+
+}
+.cost{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+        }
+    }
+}
+.four{
+    display: flex;
+gap: 20px;
+    align-items: center;
+    padding: 50px 116px;
+    .ss{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+    }
+    .texts{
+        background-image: url(./girl.png);
+        background-repeat: no-repeat;
+        width: 468.00018310546875px;
+height: 500.0000915527344px;
+opacity: 1;
+padding: 40px 24px;
+display: flex;
+flex-direction: column;
+gap: 20px;
+h3{
+    color: #FFE353;
+    font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 0%;
+
+}
+h2{
+    color:whitesmoke;
+    font-family: Inter;
+font-weight: 600px;
+font-style: Semi Bold;
+font-size: 30px;
+line-height: 150%;
+letter-spacing: 0%;
+
+}
+    }
+    .fourcard2{
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+        width: 350px;
+height: 500px;
+gap: 20px;
+opacity: 1;
+        .fourmini{
+padding: 24px 24px;
+display: flex;
+flex-direction: column;
+gap: 68px;
+background-color: #CFF1EC;
+width: 350px;
+height: 240px;
+opacity: 1;
+border-radius: 12px;
+
+        }
+         .fourmini2{
+padding: 24px 24px;
+display: flex;
+flex-direction: column;
+gap: 68px;
+background-color: #FDDBDB;
+width: 350px;
+height: 240px;
+opacity: 1;
+border-radius: 12px;
+
+        }
+    }
+    .fourcard3{
+padding:         30px 24px;
+width: 350px;
+height: 500px;
+opacity: 1;
+border-radius: 12px;
+background-color: #1C404C;
+color: white;
+display: flex;
+flex-direction: column;
+gap: 174px;
+    }
+}
+.fife{
+margin-left: 246px;
+}
+.six{
+    padding: 50px 195px;
+    display: flex;
+    align-items: center;
+    gap: 112px;
+    .sixtext{
+        display: flex;
+        flex-direction: column;
+        gap: 40px;
+        p{
+            color: #181B39;
+            font-family: Inter;
+font-weight: 500px;
+font-style: Medium;
+font-size: 20px;
+line-height: 140%;
+letter-spacing: 0%;
+
+        }
+        .ella{
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+    }
+}
+.seven{
+    display: flex;
+    align-items: center;
+    gap: 100px;
+    padding: 50px 216px;
+    .bigcard{
+        padding: 20px 20px;
+        background-color: #0D1525;
+        color: white;
+    }
+    .bigcard2{
+             padding: 20px 20px;
+             background-color: whitesmoke;
+             color: #0D1525;
+    }
+}
